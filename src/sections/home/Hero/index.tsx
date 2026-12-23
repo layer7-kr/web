@@ -2,7 +2,7 @@
 
 import Layer7Symbol from '@/components/Layer7Symbol';
 import Image from 'next/image';
-import { HeroDescription, HeroTitle, ApplyButton } from './shared';
+import { HeroDescription, HeroTitle } from './shared';
 import * as s from './style.css';
 
 export default function HomeHeroSection() {
@@ -32,12 +32,7 @@ export default function HomeHeroSection() {
             </HeroDescription>
           </div>
         </div>
-        <div className={s.buttons}>
-            <ApplyButton active href='https://ctf.layer7.kr'>
-              Layer7 CTF 2026
-            </ApplyButton>
-        </div>
       </div>
-    </section >
+    </section>
   );
 }
